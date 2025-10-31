@@ -1,0 +1,66 @@
+.parentsee{
+    display: flex;
+    justify-content: center;
+}
+.Seeproject{
+    background-color: white;
+    height: 200px;
+    position: absolute;
+    width: 80%;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.seecontent h3{
+    text-align: start !important;
+    width:450px;
+    font-weight: bold;
+}
+.seeinput{
+    position: relative;
+}
+.seeinput button{
+    top:4px;
+    position: absolute;
+    left:69%;
+    width: 150px;
+    height:55px;
+    padding:10px;
+    border-radius:25px;
+    background-color: rgb(195, 42, 42);
+    color:white;
+    font-weight: bold;
+}
+.seeinput button:hover{
+    color: white !important;
+}
+.seeinput input{
+   width:500px;
+   height:40px;
+   padding:30px;
+   border-radius: 10px;
+   border:2px solid rgb(195, 42, 42);
+}
+.seeinput input::placeholder{
+    font-weight:700;
+}
+.seeinput input:focus{
+    border:2px solid rgb(195, 42, 42) !important;
+}
+@media (max-width:800px) {
+    .Seeproject{
+        display: block;
+        padding:30px;
+      width: 100%;
+    }
+    .seecontent h3{
+        width:100%;
+    }
+    .seeinput{
+        margin-top: 20px;
+    }
+    .seeinput button{
+        left:65%;
+    }
+}

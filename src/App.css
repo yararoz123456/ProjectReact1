@@ -1,0 +1,9 @@
+body{
+  background-color: rgb(13, 12, 12);
+}
+.ViewProject{
+  height: 100vh;
+}
+.ViewProject{
+  place-content: start;
+}

@@ -1,0 +1,17 @@
+.projects {
+  min-height: 300px;
+  background-color: rgb(13, 12, 12);
+  font-weight: bold;
+}
+.projects h2{
+   width: 100%;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+.divprojects {
+  padding: 10px;
+  position: relative;
+}
+.projects p{
+    opacity: 0.5;
+}
